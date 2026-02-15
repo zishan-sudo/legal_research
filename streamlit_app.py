@@ -1,0 +1,8 @@
+"""Streamlit entry point for the Legal Research Agent."""
+
+from src.ui.app import main
+
+if __name__ == "__main__":
+    main()
+else:
+    main()

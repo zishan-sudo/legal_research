@@ -1,0 +1,13 @@
+## Deliverables
+
+1. **Source Code** – Public Git repository with clear structure and run instructions.
+2. **README** – Briefly explain:
+    - How the agent loop works
+    - What tools you integrated
+    - Your context strategy
+    - 3–5 evaluation scenarios and what “success” means
+3. **Example Transcript** – A real session from goal → plan → execution → result.
+4. **Short Demo Video (3–5 min)** covering:
+    - What your system can do
+    - How information flows (context + tools)
+    - How you would improve or extend it

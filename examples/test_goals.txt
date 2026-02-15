@@ -1,0 +1,8 @@
+# Test Goals for Legal Research Agent
+# Each line is a research goal for testing
+
+Research GDPR requirements for AI systems in healthcare
+Compare GDPR and CCPA privacy requirements for technology companies
+Find precedents on employment contract non-compete clauses in Germany
+Research EU AI Act high-risk classification criteria and compliance requirements
+Analyze data breach notification requirements across EU member states

@@ -1,0 +1,62 @@
+# Application Configuration
+app:
+  name: "Legal Research Assistant"
+  version: "2.0.0"
+  log_level: "INFO"
+
+# LLM Configuration
+llm:
+  provider: "openai"
+  model: "gpt-5.2"
+  max_tokens: 4096
+  temperature: 0.7
+  max_context_tokens: 120000
+
+# LangFuse Configuration
+langfuse:
+  enabled: true
+  host: "https://cloud.langfuse.com"
+
+# Agent Configuration
+agent:
+  max_replanning_rounds: 2
+  max_tasks_per_plan: 8
+  min_tasks_per_plan: 3
+
+# Context Management
+context:
+  max_fill_rate: 0.70
+  file_threshold_tokens: 1000
+  keep_recent_tool_calls: 5
+  keep_recent_messages: 10
+
+# Tools Configuration
+tools:
+  web_search:
+    provider: "tavily"
+    max_results: 5
+    search_depth: "basic"
+    timeout_seconds: 30
+
+  web_page_reader:
+    timeout_seconds: 10
+    max_content_length: 5000
+    retry_count: 2
+
+# Streamlit UI
+ui:
+  theme: "light"
+  enable_traces: true
+  auto_refresh_interval: 2
+
+# Logging
+logging:
+  format: "json"
+  output_dir: ".logs"
+  session_transcript: true
+
+# Output
+output:
+  dir: ".output"
+  save_session_json: true
+  save_transcript_md: true
